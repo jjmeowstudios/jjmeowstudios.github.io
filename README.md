@@ -33,3 +33,7 @@ Screenshots: first three approved ASO images, `v2/iphone/en-US` and `es-ES`, cop
 The game facts and mode comparison are visible static HTML in both languages. JSON-LD connects WebPage, MobileApplication, WebSite and publisher and points to the official store listings with sameAs. Claims match the on-page content; no invented ratings or usage figures. robots.txt allows general crawling.
 
 For measurement, verify the domain in Bing Webmaster Tools and Google Search Console, submit the sitemap and monitor indexed pages, queries and available AI citation reports. Account setup and measurements have not been completed in this repository. Citation visibility is not guaranteed. No special AI markup or llms.txt is required for these changes.
+
+## Web del estudio
+
+La portada está en `/` y `/es/`. Las páginas de producto están en `/en/brainbloq/`, `/es/brainbloq/`, `/en/xtrivo/` y `/es/xtrivo/`. Los recursos compartidos de la portada y Xtrivo se encuentran en `site-assets/`. Los enlaces de descarga de Xtrivo se añadirán cuando estén disponibles.
