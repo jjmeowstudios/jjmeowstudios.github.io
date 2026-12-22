@@ -1,39 +1,31 @@
-# BrainBloq web
+# JJ Meow Studios
 
-Web estática en español. Servir esta carpeta, sin compilación.
+Web estática bilingüe del estudio, publicada mediante GitHub Pages.
 
-## Dominio y SEO
+## Estructura
 
-Dominio canónico: https://jjmeowstudios.github.io/ (enlazado desde App Store).
-Si cambia el dominio, actualizar canonical, Open Graph, JSON-LD, robots.txt y sitemap.xml.
+- `/` y `/en/` — Portada en inglés.
+- `/es/` — Portada en español.
+- `/es/juegos/` y `/en/games/` — Catálogo de juegos.
+- `/es/apps/` y `/en/apps/` — Catálogo de aplicaciones.
+- `/{es,en}/brainbloq/` y `/{es,en}/xtrivo/` — Fichas de producto.
 
-- robots.txt permite el rastreo general e indica el sitemap.
-- Datos estructurados: Organization, WebSite y MobileApplication; sin valoraciones inventadas.
-- Las preguntas frecuentes incluyen información de los tres modos en el HTML, sin depender del selector JavaScript.
-- No publicar index.previous.html: es una copia de seguridad, lleva noindex para evitar su indexación.
+## Editar la web
 
-## Al publicar
+La portada y los catálogos se generan desde `scripts/build-studio.py`. Edita sus textos y plantillas y ejecuta desde la raíz
 
-1. Subir estos archivos al hosting, conservando app-ads.txt.
-2. Comprobar que la portada, robots.txt y sitemap.xml responden 200, sin autenticación ni cabeceras X-Robots-Tag: noindex.
-3. Verificar el sitio en Google Search Console y enviar https://jjmeowstudios.github.io/sitemap.xml.
-4. Solicitar indexación de la portada mediante Inspección de URLs.
-5. Validar datos estructurados con Rich Results Test y revisar rendimiento con PageSpeed Insights.
+```sh
+python3 scripts/build-studio.py
+```
 
-Los cambios locales no actualizan la web pública. La indexación y las menciones en asistentes de IA no están garantizadas. No hay un marcado especial que garantice aparecer en respuestas generativas; la base es contenido accesible, preciso y rastreable.
+Las fichas de producto están en sus respectivos directorios. Tras editar Xtrivo, actualiza sus metadatos en `scripts/update-product-seo.py` y ejecuta el script. Las imágenes y estilos compartidos están en `site-assets/`. Los recursos originales de BrainBloq y la política publicitaria se conservan en el repositorio.
 
-## English and Spanish
+## SEO y búsqueda generativa
 
-English: `/`. Spanish: `/es/`. Both are static, fully translated HTML pages with reciprocal hreflang, self-canonical and localized JSON-LD.
-The home page uses the primary browser language (`es-*` => Spanish; otherwise English). This is a language signal, not physical-country detection. GitHub Pages cannot resolve country server-side. A manual EN/ES selection is remembered when localStorage is available. `/?lang=en` explicitly opens English; `/es/` always opens Spanish. No IP geolocation service or location permission is used.
-Screenshots: first three approved ASO images, `v2/iphone/en-US` and `es-ES`, copied to `images/brainbloq/en` and `es` respectively.
+Cada página tiene título, descripción, URL canónica y enlaces de idioma. La portada y los catálogos incluyen datos estructurados de organización y listas de productos. Las fichas describen funciones reales y contienen datos estructurados de la aplicación. `sitemap.xml` y `robots.txt` facilitan el rastreo.
 
-## GEO / AI search
+Al configurar un dominio propio, actualiza las URL canónicas, referencias de datos estructurados, metadatos sociales, sitemap y robots. Ajusta también `BASE` en los scripts. Registra el dominio en Google Search Console y Bing Webmaster Tools y envía el sitemap. La indexación y las citas de asistentes dependen de cada buscador.
 
-The game facts and mode comparison are visible static HTML in both languages. JSON-LD connects WebPage, MobileApplication, WebSite and publisher and points to the official store listings with sameAs. Claims match the on-page content; no invented ratings or usage figures. robots.txt allows general crawling.
+## Publicación
 
-For measurement, verify the domain in Bing Webmaster Tools and Google Search Console, submit the sitemap and monitor indexed pages, queries and available AI citation reports. Account setup and measurements have not been completed in this repository. Citation visibility is not guaranteed. No special AI markup or llms.txt is required for these changes.
-
-## Web del estudio
-
-La portada está en `/` y `/es/`. Las páginas de producto están en `/en/brainbloq/`, `/es/brainbloq/`, `/en/xtrivo/` y `/es/xtrivo/`. Los recursos compartidos de la portada y Xtrivo se encuentran en `site-assets/`. Los enlaces de descarga de Xtrivo se añadirán cuando estén disponibles.
+GitHub Pages sirve los archivos estáticos desde la rama configurada en el repositorio. Revisa las páginas en ambos idiomas antes de subir cambios. Mantén `app-ads.txt` publicado en la raíz.

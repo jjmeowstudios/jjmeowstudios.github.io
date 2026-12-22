@@ -1,0 +1,65 @@
+:root{--ink:#1d1930;--muted:#615e70;--paper:#f8f6f1;--line:#ded9e3;--purple:#6534cf;--dark:#211b37}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body.studio-site{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+.studio-site a{color:inherit;text-decoration:none}
+.studio-site a:focus-visible{outline:3px solid #7952e5;outline-offset:5px}
+.studio-site .shell{width:min(1320px,100%);padding-inline:clamp(22px,5.5vw,88px);margin-inline:auto}
+.studio-site .site-header{border-bottom:1px solid var(--line)}
+.studio-site .header-inner{min-height:84px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.studio-site .wordmark{display:inline-flex;align-items:center;gap:12px;font-size:21px;letter-spacing:-1.1px;font-weight:800;white-space:nowrap}
+.studio-site .wordmark img{width:43px;height:43px}
+.studio-site .site-nav{display:flex;align-items:center;gap:clamp(15px,2.4vw,36px);font-size:14px;font-weight:650}
+.studio-site .site-nav a:hover,.studio-site .text-link:hover{color:var(--purple)}
+.studio-site .site-nav a[aria-current=page]{color:var(--purple)}
+.studio-site .languages{display:flex;gap:8px;align-items:center;border-left:1px solid var(--line);padding-left:20px;font-size:12px;letter-spacing:.04em}
+.studio-site .languages a:not([aria-current=page]){color:var(--muted)}
+.studio-site .hero-studio{display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(32px,5vw,85px);align-items:center;padding-block:clamp(46px,6vw,92px)}
+.studio-site .overline{font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-weight:800;color:var(--purple);margin:0 0 16px}
+.studio-site h1,.studio-site h2,.studio-site h3,.studio-site p{margin:0}
+.studio-site h1{font-size:clamp(48px,6.6vw,102px);line-height:.96;letter-spacing:-.075em;font-weight:800}
+.studio-site h1 span{color:var(--purple)}
+.studio-site .hero-description{font-size:clamp(17px,1.55vw,22px);line-height:1.55;color:var(--muted);max-width:510px;margin-top:24px}
+.studio-site .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.studio-site .solid-link{display:inline-flex;align-items:center;justify-content:center;gap:18px;border-radius:8px;background:var(--ink);color:white;padding:15px 20px;font-size:15px;font-weight:700}
+.studio-site .solid-link:hover{background:var(--purple)}
+.studio-site .outline-link{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.studio-site .outline-link:hover{color:white}
+.studio-site .hero-visual{margin:0;position:relative;overflow:hidden;border-radius:20px;background:#211b37;aspect-ratio:1.28}
+.studio-site .hero-visual img{width:100%;height:100%;display:block;object-fit:cover}
+.studio-site .hero-visual figcaption{position:absolute;bottom:15px;left:22px;font-size:10px;font-weight:700;letter-spacing:.15em;color:#d4c6ff}
+.studio-site .section-head{border-top:1px solid var(--line);padding-top:27px;margin-bottom:25px;display:flex;align-items:baseline;justify-content:space-between;gap:18px}
+.studio-site h2{font-size:clamp(34px,4vw,60px);letter-spacing:-.06em;line-height:1.05}
+.studio-site .section-head p{font-size:15px;color:var(--muted)}
+.studio-site .collections{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;padding-bottom:60px}
+.studio-site .collection{border:1px solid var(--line);border-radius:20px;overflow:hidden;background:#fff}
+.studio-site .collection-art{height:clamp(210px,24vw,345px);position:relative;overflow:hidden;isolation:isolate}
+.studio-site .game-art{background:radial-gradient(ellipse at 65% 10%,#ffe8a0,#f6a54b 60%,#c85b7b)}
+.studio-site .app-art{background:radial-gradient(ellipse at 70% 12%,#a49aff,#5a51cf 52%,#28214f)}
+.studio-site .collection-art .shot{position:absolute;width:27%;height:83%;object-fit:contain;top:9%;border-radius:10px;box-shadow:0 12px 25px #21123355}
+.studio-site .shot.one{left:18%;transform:rotate(-12deg)}
+.studio-site .shot.two{left:37%;height:93%;top:4%;z-index:2;transform:rotate(-2deg)}
+.studio-site .shot.three{left:58%;transform:rotate(11deg)}
+.studio-site .collection-art .art-icon{position:absolute;width:13%;border-radius:22%;bottom:8%;left:5%;z-index:3;box-shadow:0 8px 20px #21123355}
+.studio-site .collection-copy{padding:clamp(20px,2.5vw,36px)}
+.studio-site .collection-copy .overline{margin-bottom:8px}
+.studio-site .collection-copy h3{font-size:clamp(28px,3vw,44px);line-height:1.12;letter-spacing:-.05em}
+.studio-site .collection-copy p{font-size:16px;line-height:1.55;color:var(--muted);margin:10px 0 16px}
+.studio-site .text-link{font-weight:750;color:var(--purple);display:inline-flex;align-items:center;gap:10px}
+.studio-site .collection-links{display:flex;flex-wrap:wrap;gap:12px 22px}
+.studio-site .about{background:var(--dark);color:white;padding-block:45px}
+.studio-site .about-inner{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}
+.studio-site .about .overline{color:#bdabff}
+.studio-site .about p:not(.overline){font-size:17px;line-height:1.6;color:#d4cde8;max-width:550px}
+.studio-site .site-footer{padding-block:26px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+.studio-site .footer-inner{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}
+.studio-site .catalog-intro{padding-block:55px 36px}
+.studio-site .catalog-intro h1{font-size:clamp(48px,7vw,96px)}
+.studio-site .skip{position:absolute;left:-10000px}
+.studio-site .skip:focus{left:12px;top:12px;background:white;padding:12px;z-index:10}
+@media(max-width:760px){.studio-site .header-inner{min-height:70px;flex-wrap:wrap;padding-block:14px;gap:14px}.studio-site .site-nav{width:100%;justify-content:space-between;gap:10px}.studio-site .languages{padding-left:10px}.studio-site .hero-studio,.studio-site .collections,.studio-site .about-inner{grid-template-columns:1fr}.studio-site .hero-studio{gap:26px;padding-block:34px}.studio-site .hero-visual{max-height:380px}.studio-site .section-head{display:block}.studio-site .section-head p{margin-top:8px}.studio-site .collection-art{height:250px}.studio-site .collections{padding-bottom:35px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.studio-site .category-title{font-size:clamp(23px,2.4vw,36px);letter-spacing:-.05em;margin:0 0 15px}
+.studio-site .category-title a:hover{color:var(--purple)}
+.studio-site .catalog-block{min-width:0}
+.studio-site .catalog-block .collection{height:calc(100% - 55px)}
