@@ -21,3 +21,8 @@ body:has(.studio-home){background:#101224;color:#f8f6ff}body:has(.studio-home) h
 
 .lang-switch{white-space:nowrap;font-size:12px;color:#b9b5d5}@media(max-width:720px){.nav{height:auto;min-height:68px;flex-wrap:wrap;padding-top:10px;padding-bottom:10px}.navlinks{flex-wrap:wrap}}
 .product-page .brand img.studio-mark{width:42px;height:42px;border-radius:11px;object-fit:cover}
+.availability-label{display:inline-block;margin:4px 0 0;padding:7px 12px;border:1px solid #625bb1;border-radius:20px;color:#d7d4ff;font-size:13px;font-weight:700}
+.store-status-list{display:flex;gap:12px;flex-wrap:wrap;margin:18px 0 0}
+.store-status{display:flex;align-items:center;gap:14px;border:1px solid #393b58;background:#1a1c32;border-radius:12px;padding:12px 16px}
+.store-status span{font-weight:750;color:#fff}
+.store-status strong{font-size:12px;color:#c3b9ff;background:#30284e;border-radius:20px;padding:5px 9px}
