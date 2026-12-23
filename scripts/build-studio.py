@@ -4,7 +4,7 @@ from html import escape
 import json
 
 ROOT = Path(__file__).resolve().parents[1]
-BASE = "https://jjmeowstudios.github.io"
+BASE = "https://jjmeowstudios.com"
 LANG = {
     "es": {
         "games": "Juegos", "apps": "Apps", "studio": "El estudio",

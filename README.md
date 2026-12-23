@@ -1,6 +1,6 @@
 # JJ Meow Studios
 
-Web estática bilingüe del estudio, publicada mediante GitHub Pages.
+Web estática bilingüe del estudio, publicada mediante GitHub Pages en https://jjmeowstudios.com.
 
 ## Estructura
 
@@ -24,7 +24,7 @@ Las fichas de producto están en sus respectivos directorios. Tras editar Xtrivo
 
 Cada página tiene título, descripción, URL canónica y enlaces de idioma. La portada y los catálogos incluyen datos estructurados de organización y listas de productos. Las fichas describen funciones reales y contienen datos estructurados de la aplicación. `sitemap.xml` y `robots.txt` facilitan el rastreo.
 
-Al configurar un dominio propio, actualiza las URL canónicas, referencias de datos estructurados, metadatos sociales, sitemap y robots. Ajusta también `BASE` en los scripts. Registra el dominio en Google Search Console y Bing Webmaster Tools y envía el sitemap. La indexación y las citas de asistentes dependen de cada buscador.
+El dominio está definido en `CNAME` y en `BASE` de los scripts. Si cambia, actualiza también las URL canónicas, referencias de datos estructurados, metadatos sociales, sitemap y robots. Registra el dominio en Google Search Console y Bing Webmaster Tools y envía el sitemap. La indexación y las citas de asistentes dependen de cada buscador.
 
 ## Publicación
 

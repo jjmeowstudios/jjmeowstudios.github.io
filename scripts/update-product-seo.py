@@ -5,7 +5,7 @@ import json
 import re
 
 ROOT = Path(__file__).resolve().parents[1]
-BASE = "https://jjmeowstudios.github.io"
+BASE = "https://jjmeowstudios.com"
 
 for lang in ("es", "en"):
     for product in ("brainbloq", "xtrivo"):
