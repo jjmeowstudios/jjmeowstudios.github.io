@@ -26,3 +26,38 @@ body:has(.studio-home){background:#101224;color:#f8f6ff}body:has(.studio-home) h
 .store-status{display:flex;align-items:center;gap:14px;border:1px solid #393b58;background:#1a1c32;border-radius:12px;padding:12px 16px}
 .store-status span{font-weight:750;color:#fff}
 .store-status strong{font-size:12px;color:#c3b9ff;background:#30284e;border-radius:20px;padding:5px 9px}
+/* Xtrivo navigation and spacing on narrow screens */
+.product-page .mobile-menu{display:none}
+.product-page .mobile-menu summary{list-style:none;cursor:pointer;width:44px;height:44px;display:grid;place-items:center;border:1px solid #454867;border-radius:12px;color:#f8f6ff;background:#1a1c32}
+.product-page .mobile-menu summary::-webkit-details-marker{display:none}
+.product-page .mobile-menu summary:focus-visible{outline:3px solid #9daaff;outline-offset:3px}
+.product-page .hamburger{display:grid;gap:5px;width:20px}
+.product-page .hamburger i{display:block;height:2px;border-radius:2px;background:currentColor}
+.product-page .mobile-menu[open] .hamburger i:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.product-page .mobile-menu[open] .hamburger i:nth-child(2){opacity:0}
+.product-page .mobile-menu[open] .hamburger i:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+@media(max-width:800px){
+ .product-page .wrap{padding-inline:max(20px,env(safe-area-inset-left));padding-right:max(20px,env(safe-area-inset-right))}
+ .product-page .nav{height:68px;min-height:68px;flex-wrap:nowrap;padding-block:0;gap:12px}
+ .product-page .desktop-nav{display:none}
+ .product-page .mobile-menu{display:block;position:relative;z-index:5}
+ .product-page .mobile-menu nav{position:absolute;right:0;top:calc(100% + 10px);width:min(260px,calc(100vw - 40px));display:flex;flex-direction:column;align-items:stretch;gap:0;padding:8px;background:#1a1c32;border:1px solid #393b58;border-radius:15px;box-shadow:0 12px 30px #080a1b80}
+ .product-page .mobile-menu nav>a{padding:12px;border-radius:8px;font-size:15px;font-weight:650}
+ .product-page .mobile-menu nav>a:hover,.product-page .mobile-menu nav>a:focus-visible{background:#292c48}
+ .product-page .mobile-menu .pill{display:block;border:0}
+ .product-page .mobile-menu .lang-switch{padding:12px;border-top:1px solid #393b58;margin-top:4px}
+ .product-page .mobile-menu .lang-switch a{display:inline-block;padding:6px}
+ .product-page .detailhero .hero{grid-template-columns:minmax(0,1fr);padding-block:30px;gap:24px}
+ .product-page .detailhero .art{min-height:240px;padding:24px 12px;border-radius:20px}
+ .product-page .section{padding-block:28px 36px}
+ .product-page .features,.product-page .feature-display{grid-template-columns:minmax(0,1fr)}
+ .product-page .feature-display{padding:18px}
+ .product-page .brand{white-space:nowrap;letter-spacing:-.7px}
+}
+.xtrivo-stores{display:flex;flex-wrap:wrap;gap:12px;margin:20px 0 0}
+.xtrivo-store{display:inline-flex;align-items:center;gap:12px;padding:13px 23px;background:#050d1b;border:1px solid #486079;border-radius:12px;text-align:left;color:#f5f8ff}
+.xtrivo-store svg{width:27px;height:30px;flex-shrink:0}
+.xtrivo-store small{display:block;font-size:10px;color:#c2cbd9}
+.xtrivo-store strong{font-size:20px;font-weight:500;line-height:1.2}
+@media(max-width:800px){.xtrivo-store{padding:12px 14px;gap:8px}.xtrivo-store strong{font-size:17px}.xtrivo-store svg{width:22px;height:26px}}
+.xtrivo-store.store-link:hover,.xtrivo-store.store-link:focus-visible{border-color:#9daaff;background:#111b34}

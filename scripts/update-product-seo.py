@@ -45,6 +45,7 @@ for lang in ("es", "en"):
             schema = {"@context":"https://schema.org","@graph":[
                 {"@type":"Organization","@id":BASE+"/#studio","name":"JJ Meow Studios","url":BASE+"/"},
                 {"@type":"MobileApplication","@id":BASE+"/#xtrivo","name":"Xtrivo IPTV",
+                 "downloadUrl":"https://apps.apple.com/app/id6841043529","sameAs":["https://apps.apple.com/app/id6841043529"],
                  "applicationCategory":"MultimediaApplication","operatingSystem":"iOS, Android",
                  "description":description,"publisher":{"@id":BASE+"/#studio"}},
                 {"@type":"WebPage","@id":url+"#page","url":url,"name":title,"description":description,
