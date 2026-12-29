@@ -155,3 +155,13 @@ a.xp-store:hover { border-color: var(--accent); background: #192f56 }
   .xp-footer a:last-child { margin-left: 0 }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto } }
+
+/* Preserve the full screenshot aspect ratio at every screen size. */
+.xp-shot{height:auto;max-height:73%;width:auto;object-fit:contain}
+.xp-shot-center{height:auto;max-height:87%}
+.xp-panel-visual img{width:auto;height:auto;max-width:100%;max-height:clamp(310px,36vw,470px);object-fit:contain}
+@media(max-width:800px){
+ .xp-shot{height:auto;max-height:73%}
+ .xp-shot-center{height:auto;max-height:88%}
+ .xp-panel-visual img{height:auto;max-height:min(380px,65vh)}
+}
