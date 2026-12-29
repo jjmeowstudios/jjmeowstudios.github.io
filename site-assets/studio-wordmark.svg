@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 76" role="img" aria-label="JJ Meow Studios">
+<g transform="translate(0 1) scale(.32)"><g id="terminal-cat">
+  <g fill="none" stroke="#102653" stroke-width="9" stroke-linecap="round">
+    <path d="M37 139 12 133 M37 153 12 159 M243 139 268 133 M243 153 268 159"/>
+  </g>
+  <path d="M46 69 67 30 Q71 23 77 30 L98 53 H182 L203 30 Q209 23 213 30 L234 69 V178 Q234 205 208 205 H72 Q46 205 46 178 Z" fill="#102653" stroke="#7895bf" stroke-width="2"/>
+  <path d="M49 85 Q49 65 70 65 H210 Q231 65 231 85 V101 H49 Z" fill="#58e8c1"/>
+  <g fill="#102653"><circle cx="76" cy="83" r="6"/><circle cx="98" cy="83" r="6"/><circle cx="120" cy="83" r="6"/></g>
+  <g fill="none" stroke="#58e8c1" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"><path d="m85 132 19 13-19 13 M121 164 h25"/></g>
+</g></g>
+<g fill="#102653" font-family="Arial, Helvetica, sans-serif">
+<text x="96" y="37" font-size="37" font-weight="800" letter-spacing="-1.7">JJ Meow</text>
+<text x="98" y="63" font-size="23" font-weight="600" letter-spacing="4.3">Studios</text>
+</g></svg>

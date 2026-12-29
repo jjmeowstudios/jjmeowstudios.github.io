@@ -1,1 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 112 106" role="img" aria-label="JJ Meow Studios"><path fill="#9250ff" fill-rule="evenodd" d="M37 5 Q37 2 40 4 L59 19 H82 L101 4 Q105 1 105 6 V69 C105 90 91 103 72 103 C58 103 47 97 41 86 L48 74 H57 C59 82 64 86 72 86 C82 86 87 79 87 68 V35 H55 V58 C55 80 43 94 24 94 C10 94 2 85 2 70 V65 H19 C19 72 23 77 30 77 C35 77 37 71 37 62 Z M94 19 Q95 29 104 31 Q95 32 94 43 Q92 33 83 31 Q92 29 94 19 Z"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -25 280 280" role="img" aria-label="JJ Meow Studios"><g id="terminal-cat">
+  <g fill="none" stroke="#102653" stroke-width="9" stroke-linecap="round">
+    <path d="M37 139 12 133 M37 153 12 159 M243 139 268 133 M243 153 268 159"/>
+  </g>
+  <path d="M46 69 67 30 Q71 23 77 30 L98 53 H182 L203 30 Q209 23 213 30 L234 69 V178 Q234 205 208 205 H72 Q46 205 46 178 Z" fill="#102653" stroke="#7895bf" stroke-width="2"/>
+  <path d="M49 85 Q49 65 70 65 H210 Q231 65 231 85 V101 H49 Z" fill="#58e8c1"/>
+  <g fill="#102653"><circle cx="76" cy="83" r="6"/><circle cx="98" cy="83" r="6"/><circle cx="120" cy="83" r="6"/></g>
+  <g fill="none" stroke="#58e8c1" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"><path d="m85 132 19 13-19 13 M121 164 h25"/></g>
+</g></svg>

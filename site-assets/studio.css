@@ -63,3 +63,19 @@ body.studio-site{margin:0;background:var(--paper);color:var(--ink);font-family:I
 .studio-site .category-title a:hover{color:var(--purple)}
 .studio-site .catalog-block{min-width:0}
 .studio-site .catalog-block .collection{height:calc(100% - 55px)}
+.studio-site .wordmark img{width:171px;height:48px;display:block}
+
+/* Catalog cards */
+.studio-site .collection{display:flex;flex-direction:column}
+.studio-site .collection-art{flex-shrink:0}
+.studio-site .collection-copy{display:flex;flex-direction:column;align-items:flex-start;flex:1;padding:clamp(24px,3vw,40px);gap:0}
+.studio-site .collection-copy .overline{margin:0 0 7px;font-size:11px;line-height:1.4}
+.studio-site .collection-copy h3{margin:0}
+.studio-site .platform-tags{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0 0}
+.studio-site .platform-tags span{display:inline-flex;align-items:center;padding:4px 11px;border:1px solid #ded5ee;border-radius:20px;background:#f4efff;color:#53349b;font-size:12px;font-weight:700;line-height:1.4}
+.studio-site .collection-copy p:not(.overline){margin:15px 0 20px;line-height:1.55}
+.studio-site .collection-links{margin-top:auto;gap:10px;display:flex;flex-wrap:wrap}
+.studio-site .collection-links .text-link{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:9px 14px;border:1px solid #ded5ee;border-radius:9px;font-size:14px;line-height:1.3}
+.studio-site .collection-links .text-link:first-child{background:#27203f;color:white;border-color:#27203f}
+.studio-site .collection-links .text-link:first-child:hover{background:#6534cf;border-color:#6534cf}
+@media(max-width:760px){.studio-site .collection-copy{padding:24px}.studio-site .collection-links .text-link{min-height:44px}}

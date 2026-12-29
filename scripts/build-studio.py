@@ -60,7 +60,7 @@ def header(lang, kind):
                        (' aria-current="page"' if l == lang else '') + f'>{l.upper()}</a>' for l in LANG)
     return f'''<a class="skip" href="#main">{d["skip"]}</a>
 <header class="site-header"><div class="shell header-inner">
-<a class="wordmark" href="{route(lang,"home")}"><img src="/site-assets/studio-logo.svg" alt="" width="43" height="43">JJ Meow Studios</a>
+<a class="wordmark" href="{route(lang,"home")}"><img src="/site-assets/studio-wordmark.svg" alt="JJ Meow Studios" width="171" height="48"></a>
 <nav class="site-nav" aria-label="{d["home"]}">{nav}<span class="languages">{switches}</span></nav>
 </div></header>'''
 
@@ -82,8 +82,8 @@ def card(lang, kind, in_catalog=False):
     label = d["game"] if kind == "games" else d["app"]
     copy = d["gamecopy"] if kind == "games" else d["appcopy"]
     return f'''<article class="collection">{artwork(lang,kind)}
-<div class="collection-copy"><p class="overline">{label} · iOS / Android</p>
-<h3>{title}</h3><p>{copy}</p><div class="collection-links">
+<div class="collection-copy"><p class="overline">{label}</p>
+<h3>{title}</h3><div class="platform-tags"><span>iOS</span><span>Android</span></div><p>{copy}</p><div class="collection-links">
 {link(lang,product,d["view"]+" →","text-link")}
 {"" if in_catalog else link(lang,kind,d["all"]+" →","text-link")}</div></div></article>'''
 
@@ -110,6 +110,7 @@ def document(lang, kind, title, description, body):
 <meta property="og:image" content="{BASE}/site-assets/studio-social.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/site-assets/studio-logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/site-assets/studio-apple-touch.png">
 <link rel="stylesheet" href="/site-assets/studio.css">
 <script type="application/ld+json">{json.dumps(data,ensure_ascii=False)}</script>
 </head><body class="studio-site">{header(lang,kind)}<main id="main">{body}</main>
@@ -128,8 +129,8 @@ def home(lang):
 </section>
 <section class="shell"><div class="section-head"><h2>{d["catalog"]}</h2><p>{d["catalogdesc"]}</p></div>
 <div class="collections">
-<section class="catalog-block"><h2 class="category-title">{link(lang,"games",d["games"]+" ↗")}</h2>{card(lang,"games")}</section>
-<section class="catalog-block"><h2 class="category-title">{link(lang,"apps",d["apps"]+" ↗")}</h2>{card(lang,"apps")}</section></div></section>
+<section class="catalog-block"><h2 class="category-title">{link(lang,"games",d["games"])}</h2>{card(lang,"games")}</section>
+<section class="catalog-block"><h2 class="category-title">{link(lang,"apps",d["apps"])}</h2>{card(lang,"apps")}</section></div></section>
 <section class="about" id="estudio"><div class="shell about-inner">
 <div><p class="overline">JJ Meow Studios</p><h2>{d["about"]}</h2></div>
 <p>{d["aboutdesc"]}</p></div></section>'''
