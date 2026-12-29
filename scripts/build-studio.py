@@ -84,8 +84,8 @@ def card(lang, kind, in_catalog=False):
     return f'''<article class="collection">{artwork(lang,kind)}
 <div class="collection-copy"><p class="overline">{label}</p>
 <h3>{title}</h3><div class="platform-tags"><span>iOS</span><span>Android</span></div><p>{copy}</p><div class="collection-links">
-{link(lang,product,d["view"]+" →","text-link")}
-{"" if in_catalog else link(lang,kind,d["all"]+" →","text-link")}</div></div></article>'''
+{link(lang,product,d["view"],"text-link")}
+{"" if in_catalog else link(lang,kind,d["all"],"text-link")}</div></div></article>'''
 
 def document(lang, kind, title, description, body):
     canonical = BASE + route(lang,kind)
@@ -123,8 +123,8 @@ def home(lang):
 <div><p class="overline">JJ Meow Studios · Indie studio</p>
 <h1>{d["hero"]}<br><span>{d["accent"]}</span></h1>
 <p class="hero-description">{d["intro"]}</p><div class="actions">
-{link(lang,"games",d["explore"]+" →","solid-link")}
-{link(lang,"apps",d["exploreapps"]+" →","solid-link outline-link")}</div></div>
+{link(lang,"games",d["explore"],"solid-link")}
+{link(lang,"apps",d["exploreapps"],"solid-link outline-link")}</div></div>
 </section>
 <section class="shell"><div class="section-head"><h2>{d["catalog"]}</h2><p>{d["catalogdesc"]}</p></div>
 <div class="collections">
@@ -142,7 +142,7 @@ def catalog(lang,kind):
 <h1>{d[kind]}<span>.</span></h1><p class="hero-description">{intro}</p></section>
 <section class="shell"><div class="section-head"><h2>{d["catalog"]}</h2></div>
 <div class="collections">{card(lang,kind,True)}</div>
-<div class="actions" style="margin:0 0 42px">{link(lang,"home","← "+d["back"],"text-link")}</div></section>'''
+<div class="actions" style="margin:0 0 42px">{link(lang,"home",d["back"],"text-link")}</div></section>'''
     return document(lang,kind,d[kind]+" | JJ Meow Studios",intro,body)
 
 for lang in LANG:
