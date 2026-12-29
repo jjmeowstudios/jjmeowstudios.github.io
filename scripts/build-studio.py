@@ -60,7 +60,7 @@ def header(lang, kind):
                        (' aria-current="page"' if l == lang else '') + f'>{l.upper()}</a>' for l in LANG)
     return f'''<a class="skip" href="#main">{d["skip"]}</a>
 <header class="site-header"><div class="shell header-inner">
-<a class="wordmark" href="{route(lang,"home")}"><img src="/site-assets/studio-wordmark.svg" alt="JJ Meow Studios" width="171" height="48"></a>
+<a class="wordmark" href="{route(lang,"home")}"><img src="/site-assets/studio-wordmark.svg" alt="JJ Meow Studios" width="230" height="65"></a>
 <nav class="site-nav" aria-label="{d["home"]}">{nav}<span class="languages">{switches}</span></nav>
 </div></header>'''
 
@@ -125,7 +125,6 @@ def home(lang):
 <p class="hero-description">{d["intro"]}</p><div class="actions">
 {link(lang,"games",d["explore"]+" →","solid-link")}
 {link(lang,"apps",d["exploreapps"]+" →","solid-link outline-link")}</div></div>
-<figure class="hero-visual"><img src="/site-assets/studio-visual.svg" alt="" width="640" height="500" fetchpriority="high"><figcaption>JJ / {d["mark"]}</figcaption></figure>
 </section>
 <section class="shell"><div class="section-head"><h2>{d["catalog"]}</h2><p>{d["catalogdesc"]}</p></div>
 <div class="collections">
